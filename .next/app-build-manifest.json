@@ -1,0 +1,72 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-357a9aa7cf7b0906.js",
+      "static/chunks/117-b2bd4ac898a70130.js",
+      "static/chunks/main-app-3b49c4dd962c44bc.js",
+      "static/chunks/app/_not-found/page-2258032d7ddbee9d.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-357a9aa7cf7b0906.js",
+      "static/chunks/117-b2bd4ac898a70130.js",
+      "static/chunks/main-app-3b49c4dd962c44bc.js",
+      "static/css/aa9c93330b79a9e6.css",
+      "static/chunks/972-e6acae3a74adc8b1.js",
+      "static/chunks/app/layout-d22e1f8572f39133.js"
+    ],
+    "/live-score/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-357a9aa7cf7b0906.js",
+      "static/chunks/117-b2bd4ac898a70130.js",
+      "static/chunks/main-app-3b49c4dd962c44bc.js",
+      "static/chunks/app/live-score/page-cd5883ab4ad034f1.js"
+    ],
+    "/players/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-357a9aa7cf7b0906.js",
+      "static/chunks/117-b2bd4ac898a70130.js",
+      "static/chunks/main-app-3b49c4dd962c44bc.js",
+      "static/chunks/app/players/page-a6ca1fcf9fd486b3.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-357a9aa7cf7b0906.js",
+      "static/chunks/117-b2bd4ac898a70130.js",
+      "static/chunks/main-app-3b49c4dd962c44bc.js",
+      "static/chunks/972-e6acae3a74adc8b1.js",
+      "static/chunks/app/page-45b80bcf62f11963.js"
+    ],
+    "/points-table/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-357a9aa7cf7b0906.js",
+      "static/chunks/117-b2bd4ac898a70130.js",
+      "static/chunks/main-app-3b49c4dd962c44bc.js",
+      "static/chunks/app/points-table/page-91ca94a9ae7b1394.js"
+    ],
+    "/matches/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-357a9aa7cf7b0906.js",
+      "static/chunks/117-b2bd4ac898a70130.js",
+      "static/chunks/main-app-3b49c4dd962c44bc.js",
+      "static/chunks/app/matches/page-1268a44fdca7d8dc.js"
+    ],
+    "/teams/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-357a9aa7cf7b0906.js",
+      "static/chunks/117-b2bd4ac898a70130.js",
+      "static/chunks/main-app-3b49c4dd962c44bc.js",
+      "static/chunks/972-e6acae3a74adc8b1.js",
+      "static/chunks/app/teams/page-ea253d6a60d51a4a.js"
+    ],
+    "/teams/[id]/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-357a9aa7cf7b0906.js",
+      "static/chunks/117-b2bd4ac898a70130.js",
+      "static/chunks/main-app-3b49c4dd962c44bc.js",
+      "static/chunks/972-e6acae3a74adc8b1.js",
+      "static/chunks/app/teams/[id]/page-fdbc4007255c3157.js"
+    ]
+  }
+}
